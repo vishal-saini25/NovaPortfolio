@@ -25,7 +25,16 @@ body::after, .custom-cursor-dot, .custom-cursor-ring, .denji-ambient-halo, .hero
 .text-textPrimary { color: var(--cream); }
 .text-textSecondary, .text-textMuted { color: var(--muted); }
 section, [id="main-content"] { scroll-margin-top: 4.5rem; }
-main section { padding-block: clamp(3.6rem, 7vw, 7rem); border-bottom: 1px solid #404139; }
+main section { position: relative; isolation: isolate; padding-block: clamp(3.6rem, 7vw, 7rem); border-bottom: 1px solid #404139; }
+/* A seamless ink screen sits underneath each section's type and artwork. */
+main section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("../assets/images/halftone-tile.png") repeat;
+}
 #hero {
   overflow: hidden; position: relative; isolation: isolate;
   background: linear-gradient(112deg, #0c0d0b 12%, #22261c 62%, #40301c);
