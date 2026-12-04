@@ -16,13 +16,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS 3.4.17 -->
-  <script src="https://cdn.tailwindcss.com"></script>
   
 
   
 
   <link rel="stylesheet" href="css/framework.css">
   <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/editorial.css">
 </head>
 <body id="top" class="min-h-screen antialiased selection:bg-[#D4A359]/25 selection:text-[#F3F4F6] relative">
   <div id="scroll-progress" aria-hidden="true" style="transform: scaleX(0.745226);"></div>
@@ -144,7 +144,7 @@
               <!-- Main Heading: "Nova." with Typing Animation -->
               <div class="space-y-3">
                 <h1 class="hero-h1 font-display font-extrabold text-textPrimary tracking-tight leading-[1.04] flex items-center min-h-[1.15em]">
-                  <span id="typed-text">Nova.</span><span id="typed-cursor" class="cursor-blink text-accentGold ml-0.5 font-normal">|</span>
+                  <span id="typed-text">Nova.</span>
                 </h1>
                 <!-- Concise Professional Statement -->
                 <p id="hero-statement" class="font-display text-xl sm:text-2xl lg:text-[26px] font-semibold text-textPrimary/90 leading-snug max-w-2xl">I build software and explore machine learning to solve meaningful real-world problems.</p>
@@ -184,8 +184,8 @@
             </div>
 
             <!-- Right Column: Cleanly Extracted Denji Portrait Seamlessly Blended into Background -->
-            <div class="lg:col-span-5 flex flex-col items-center lg:items-end order-first sm:order-none">
-              <div id="denji-card-wrapper" class="denji-card-wrapper w-full max-w-[280px] sm:max-w-sm lg:max-w-[400px] cursor-pointer select-none" aria-label="Interactive 3D Denji Portrait">
+            <div class="lg:col-span-5 flex flex-col items-center lg:items-end cover-column">
+              <div id="denji-card-wrapper" class="denji-card-wrapper w-full max-w-[280px] sm:max-w-sm lg:max-w-[400px] cursor-pointer select-none" >
                 <!-- Warm ambient back-glow matching golden-ochre hair -->
                 <div class="denji-ambient-halo" aria-hidden="true"></div>
 
@@ -197,11 +197,12 @@
                   <!-- Cleanly Segmented & Color-Balanced Denji Portrait -->
                   <div class="hero-frame w-full" data-img="IMG-05">
                     <div class="hero-media">
+                      <span class="cover-title" aria-hidden="true">DENJI</span>
                       <img id="denji-portrait" data-img-key="IMG-05" class="denji-portrait-img img-tone" alt="Illustrated portrait of Denji in a dark library, looking straight ahead — Nova's visual identity" width="736" height="736" loading="eager" fetchpriority="high" decoding="async" src="assets/images/embedded-image-01.webp">
                       <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-                      <span class="hero-chip font-mono"><i class="chip-dot"></i>denji.exe — running</span>
+                      <span class="hero-chip font-mono"><i class="chip-dot"></i>CHAINSAW MAN</span>
                     </div>
-                    <p class="hero-caption font-mono">&gt; import denji as nova</p>
+                    <p class="hero-caption font-mono">Denji <span lang="ja">デンジ</span></p>
                   </div>
                 </div>
               </div>
@@ -1146,7 +1147,6 @@
 
 
   <!-- Scripts are split into small files so they are easier to maintain. -->
-  <script src="js/tailwind-config.js"></script>
   <script src="js/portfolio-data.js"></script>
   <script src="js/image-registry.js"></script>
   <script src="js/portfolio.js"></script>

@@ -55,31 +55,6 @@ let portfolioData = JSON.parse(JSON.stringify(DEFAULT_PORTFOLIO_DATA));
     }
 
     // ===================================================================
-    // 1. TYPING ANIMATION: "Nova."
-    // ===================================================================
-    function initTypingAnimation() {
-      const textEl = document.getElementById("typed-text");
-      const cursorEl = document.getElementById("typed-cursor");
-      if (!textEl) return;
-
-      textEl.textContent = "";
-      const word = "Nova.";
-      let charIdx = 0;
-
-      function typeChar() {
-        if (charIdx < word.length) {
-          textEl.textContent += word.charAt(charIdx);
-          charIdx++;
-          setTimeout(typeChar, 130 + Math.random() * 60);
-        } else if (cursorEl) {
-          cursorEl.classList.add("cursor-blink");
-        }
-      }
-
-      setTimeout(typeChar, 280);
-    }
-
-    // ===================================================================
     // 2. INTERACTIVE 3D CARD ANIMATION FOR DENJI PORTRAIT
     // ===================================================================
     function initDenjiCardAnimation() {
@@ -362,6 +337,7 @@ let portfolioData = JSON.parse(JSON.stringify(DEFAULT_PORTFOLIO_DATA));
         if (el && val !== undefined) el.textContent = val;
       };
 
+      setTxt("typed-text", p.name + ".");
       setTxt("hero-eyebrow", p.eyebrow);
       setTxt("hero-statement", p.statement);
       setTxt("hero-supporting", p.supporting);
@@ -1022,9 +998,9 @@ let portfolioData = JSON.parse(JSON.stringify(DEFAULT_PORTFOLIO_DATA));
       renderExperience();
       renderBlogs();
       initScrollSpy();
-      initTypingAnimation();
-      initDenjiCardAnimation();
-      initCustomCursor();
+
+      if (matchMedia("(prefers-reduced-motion: no-preference) and (pointer: fine)").matches) initDenjiCardAnimation();
+
       // The canvas grid is deliberately disabled in favor of the static color field.
       initUpgrade();
     });
