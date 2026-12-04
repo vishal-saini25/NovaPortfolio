@@ -75,8 +75,7 @@ h2.h-sweep::after { display:none; }
 #experience-timeline-container article { border:0; border-bottom:1px solid var(--rule); background:none; padding-top:0; }
 #experience .img-frame { border:1px solid var(--rule); }
 #blogs { background:linear-gradient(135deg,#242622,#1d1e1a); }
-#blogs .strip-img { opacity:.87; object-position:center 38%; filter:saturate(.65); }
-#blogs .img-frame { border:0; }
+.notes-art img { display:block; width:100%; height:auto; }
 #blogs-content-container article { background:transparent; border:0; border-top:2px solid var(--brass); padding-inline:0; }
 #blogs-content-container h3 { font:normal 1.5rem/1.15 Georgia,serif; color:var(--cream); }
 .note-wm { display:none; }
